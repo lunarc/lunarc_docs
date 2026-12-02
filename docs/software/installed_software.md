@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3653, with 1 to 22 versions each *(2026-11-28 13:23)*
+Total number of applications: 3653, with 1 to 22 versions each *(2026-12-02 17:23)*
 ## A
 
 **[170 modules]**
@@ -1019,7 +1019,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-11-28 13:2
 | `flowStats` | 4.18.0, 4.22.0 |
 | `flowViz` | 1.70.0, 1.74.0 |
 | `flowWorkspace` | 4.18.0, 4.22.0 |
-| `FLTK` | 1.3.7, 1.3.8 |
+| `FLTK` | 1.3.7, 1.3.8, 1.4.4 |
 | `fma` | 2.5 |
 | `FME` | 1.3.6.3, 1.3.6.4 |
 | `fmri` | 1.9.12.1 |
@@ -1215,7 +1215,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-11-28 13:2
 | `GLAD` | 2.70.0, 2.74.0 |
 | `glasso` | 1.11 |
 | `gld` | 2.6.6, 2.6.8 |
-| `glew` | 2.1.0, 2.2.0-egl |
+| `glew` | 2.1.0, 2.2.0-egl, 2.2.0-glx |
 | `GLib` | 2.66.1, 2.68.2, 2.69.1, 2.72.1, 2.75.0, 2.77.1, 2.78.1, 2.80.4, 2.85.1, 2.85.3, 2.89.0 |
 | `GLibmm` | 2.66.4 |
 | `Glimma` | 2.16.0, 2.20.0 |
@@ -1578,7 +1578,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-11-28 13:2
 | `jaraco.functools` | 4.1.0, 4.2.1, 4.4.0 |
 | `JASPAR2020` | 0.99.10 |
 | `JasPer` | 2.0.24, 2.0.28, 2.0.33, 4.0.0, 4.2.4, 4.2.5, 4.2.8, 4.2.9 |
-| `Java` | 1.8.0_192, 11.0.16, 11.0.20, 17.0.21.1, 17.0.6, 21.0.13.1, 21.0.8, 27.0.1.1 |
+| `Java` | 1.8.0_192, 11.0.16, 11.0.20, 17.0.21.1, 17.0.6, 21.0.13.1, 21.0.8, 25.36, 27.0.1.1 |
 | `jax` | 0.3.25-CUDA-11.7.0, 0.4.25, 0.4.25-CUDA-12.1.1 |
 | `jbigkit` | 2.1 |
 | `JBTools` | 0.7.2.9 |
@@ -2255,7 +2255,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-11-28 13:2
 | `officer` | 0.6.7, 0.7.0 |
 | `oligo` | 1.70.0, 1.74.0 |
 | `oligoClasses` | 1.68.0, 1.72.0 |
-| `ollama` | 0.32.14 |
+| `ollama` | 0.32.14, 0.40.19 |
 | `onetimepass` | 1.0.1 |
 | `ontologyIndex` | 2.12 |
 | `oompaBase` | 3.2.10, 3.2.9 |
@@ -3773,7 +3773,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-11-28 13:2
 | `xmlschema` | 2.5.0 |
 | `xopen` | 1.0.1, 1.7.0, 1.9.0, 2.0.2 |
 | `xorg-macros` | 1.19.2, 1.19.3, 1.20.0, 1.20.1, 1.20.2 |
-| `xprop` | 1.2.5 |
+| `xprop` | 1.2.5, 1.2.8 |
 | `xproto` | 7.0.31 |
 | `XSLoader` | 0.24 |
 | `xtable` | 1.8-4 |
@@ -3836,4 +3836,4 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-11-28 13:2
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-11-28 13:23
+**Last updated:** 2026-12-02 17:23
