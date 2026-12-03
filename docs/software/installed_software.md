@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3653, with 1 to 22 versions each *(2026-12-02 17:23)*
+Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:23)*
 ## A
 
 **[170 modules]**
@@ -1403,7 +1403,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-02 17:2
 | `HMMER` | 3.3.2, 3.4 |
 | `hms` | 1.1.3, 1.1.4 |
 | `Hmsc` | 3.0-13, 3.3-7 |
-| `HOMER` | 5.1-R-4.4.2 |
+| `HOMER` | 5.1-R-4.4.2, 5.1-R-4.5.2 |
 | `Homo.sapiens` | 1.3.1 |
 | `Hook::LexWrap` | 0.26 |
 | `HPL` | 2.3 |
@@ -2998,7 +2998,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-02 17:2
 | `sampling` | 2.10, 2.11 |
 | `samr` | 3.0 |
 | `SamSPECTRAL` | 1.60.0, 1.64.0 |
-| `SAMtools` | 1.14, 1.16.1, 1.17, 1.18, 1.19.2, 1.21 |
+| `SAMtools` | 1.14, 1.16.1, 1.17, 1.18, 1.19.2, 1.21, 1.22.1 |
 | `sandwich` | 3.1-1 |
 | `sass` | 0.4.10, 0.4.9 |
 | `SBdecomp` | 1.2 |
@@ -3836,4 +3836,4 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-02 17:2
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-12-02 17:23
+**Last updated:** 2026-12-03 18:23
