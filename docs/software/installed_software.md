@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:23)*
+Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:23)*
 ## A
 
 **[170 modules]**
@@ -94,7 +94,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `APR-util` | 1.6.1 |
 | `Archive-Zip` | 1.68 |
 | `Archive::Extract` | 0.88 |
-| `archspec` | 0.1.2, 0.1.3, 0.2.2 |
+| `archspec` | 0.1.2, 0.1.3, 0.2.2, 0.2.5 |
 | `argon2-cffi-bindings` | 21.2.0 |
 | `argon2_cffi` | 23.1.0 |
 | `argparse` | 2.2.4, 2.3.1 |
@@ -363,7 +363,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 
 ## C
 
-**[247 modules]**
+**[248 modules]**
 
 | Modulename | Versions |
 | :--- | :--- |
@@ -591,6 +591,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `CubeLib` | 4.6, 4.8, 4.8.1, 4.8.2, 4.9, 4.9.1 |
 | `cubelyr` | 1.0.2 |
 | `CubeWriter` | 4.6, 4.8, 4.8.1, 4.8.2, 4.9, 4.9.1 |
+| `CuBIDS` | 1.3.0 |
 | `CUDA` | 11.1.1, 11.4.1, 11.7.0, 12.0.0, 12.1.1, 12.2.0, 12.6.0, 12.8.0, 12.9.1 |
 | `CUDA-Python` | 12.1.0-CUDA-12.1.1 |
 | `cuda-python` | 12.1.0 |
@@ -1669,7 +1670,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `KernSmooth` | 2.23-24, 2.23-26 |
 | `keyring` | 24.3.0, 25.6.0, 25.7.0 |
 | `keyrings.alt` | 5.0.2 |
-| `kim-api` | 2.2.1, 2.3.0 |
+| `kim-api` | 2.2.1, 2.3.0, 2.4.1 |
 | `kineto` | 0.4.0 |
 | `king` | 2.2.7 |
 | `kinship2` | 1.9.6.1, 1.9.6.2 |
@@ -1694,7 +1695,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `laeken` | 0.5.3 |
 | `lambda.r` | 1.2.4 |
 | `LAME` | 3.100 |
-| `LAMMPS` | 13Nov2026, 23Jun2022-kokkos, 29Aug2024-kokkos |
+| `LAMMPS` | 13Nov2026, 23Jun2022-kokkos, 29Aug2024-kokkos, 29Aug2024_update2-kokkos |
 | `LaplacesDemon` | 16.1.6 |
 | `lars` | 1.3 |
 | `lassosum` | 0.4.5 |
@@ -1945,7 +1946,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `mcmcse` | 1.5-0, 1.5-1 |
 | `mctc-lib` | 0.3.1 |
 | `mda` | 0.5-5 |
-| `MDI` | 1.4.29 |
+| `MDI` | 1.4.29, 1.4.35 |
 | `mdit-py-plugins` | 0.6.1 |
 | `mdurl` | 0.1.2 |
 | `medflex` | 0.6-10, 0.6-11 |
@@ -2465,7 +2466,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `plotrix` | 3.8-4 |
 | `pls` | 2.8-5 |
 | `pluggy` | 1.2.0, 1.5.0, 1.6.0 |
-| `PLUMED` | 2.7.2, 2.7.3, 2.8.0, 2.9.0, 2.9.2 |
+| `PLUMED` | 2.7.2, 2.7.3, 2.8.0, 2.9.0, 2.9.2, 2.9.4 |
 | `PLY` | 3.11 |
 | `ply` | 3.11 |
 | `plyr` | 1.8.9 |
@@ -3270,7 +3271,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `stageR` | 1.28.0, 1.32.0 |
 | `StanHeaders` | 2.32.10 |
 | `STAR` | 2.7.10b, 2.7.11a, 2.7.8a, 2.7.9a |
-| `STAR-CCM+` | 16.02.009-r8, 17.02.007-r8, 18.06.006-r8, 19.06.009-r8, 20.06.010-double, 21.02.008-r8 |
+| `STAR-CCM+` | 16.02.009-r8, 17.02.007-r8, 18.06.006-r8, 19.06.009-r8, 20.06.010-double, 21.02.008-r8, 21.04.008-r8 |
 | `STAR-Fusion` | v1.13.0 |
 | `stargazer` | 5.2.3 |
 | `starlette` | 1.0.0 |
@@ -3367,7 +3368,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `Task::Weaken` | 1.06 |
 | `tau` | 0.0-26 |
 | `taxize` | 0.10.0, 0.9.100.1 |
-| `tbb` | 2020.3, 2021.10.0, 2021.11.0, 2021.13.0, 2021.5.0 |
+| `tbb` | 2020.3, 2021.10.0, 2021.11.0, 2021.13.0, 2021.5.0, 2022.2.0 |
 | `tblib` | 2.0.0, 3.0.0 |
 | `Tcl` | 8.6.10, 8.6.11, 8.6.12, 8.6.13, 8.6.14, 8.6.16, 9.0.1, 9.0.3 |
 | `tcltk2` | 1.2-11, 1.6.1 |
@@ -3661,7 +3662,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `VSCode` | 1.104.1, 1.92.2, 1.96.4, 1.97.1 |
 | `vsn` | 3.74.0, 3.78.0 |
 | `VSURF` | 1.2.0, 1.2.1 |
-| `VTK` | 9.0.1, 9.1.0, 9.2.2, 9.2.6, 9.3.0 |
+| `VTK` | 9.0.1, 9.1.0, 9.2.2, 9.2.6, 9.3.0, 9.5.2 |
 | `Vulkan` | 1.4.328, 1.4.352 |
 
 ## W
@@ -3782,7 +3783,7 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `xts` | 0.14.1 |
 | `XVector` | 0.46.0, 0.50.0 |
 | `Xvfb` | 1.20.13, 21.1.14, 21.1.18, 21.1.3, 21.1.6, 21.1.8 |
-| `xxd` | 8.2.4220, 9.0.2112, 9.1.0307 |
+| `xxd` | 8.2.4220, 9.0.2112, 9.1.0307, 9.1.1775 |
 | `xxHash` | 0.8.2 |
 | `xyzservices` | 2024.4.0 |
 | `XZ` | 5.2.5, 5.2.7, 5.4.2, 5.4.4, 5.4.5, 5.6.3, 5.8.1, 5.8.2 |
@@ -3836,4 +3837,4 @@ Total number of applications: 3653, with 1 to 22 versions each *(2026-12-03 18:2
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-12-03 18:23
+**Last updated:** 2026-12-08 23:23
