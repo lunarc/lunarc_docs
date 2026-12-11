@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:23)*
+Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23)*
 ## A
 
 **[170 modules]**
@@ -596,7 +596,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:2
 | `CUDA-Python` | 12.1.0-CUDA-12.1.1 |
 | `cuda-python` | 12.1.0 |
 | `CUDAcore` | 11.1.1 |
-| `cuDNN` | 8.0.4.30-CUDA-11.1.1, 8.4.1.50-CUDA-11.7.0, 8.9.2.26-CUDA-12.1.1, 8.9.2.26-CUDA-12.2.0, 9.5.0.50-CUDA-12.6.0 |
+| `cuDNN` | 8.0.4.30-CUDA-11.1.1, 8.4.1.50-CUDA-11.7.0, 8.9.2.26-CUDA-12.1.1, 8.9.2.26-CUDA-12.2.0, 9.15.0.57-CUDA-12.9.1, 9.5.0.50-CUDA-12.6.0 |
 | `cummeRbund` | 2.48.0 |
 | `CUnit` | 2.1-3 |
 | `CuPy` | 13.0.0-foss-2023a-CUDA-12.1.1, 13.6.0-CUDA-12.9.1 |
@@ -1886,7 +1886,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:2
 | `MAFFT` | 7.505-with-extensions, 7.520-with-extensions, 7.526-with-extensions |
 | `magic` | 1.6-1 |
 | `magick` | 2.8.5, 2.9.0 |
-| `magma` | 2.6.2-CUDA-11.7.0, 2.7.2-CUDA-12.1.1 |
+| `magma` | 2.6.2-CUDA-11.7.0, 2.7.2-CUDA-12.1.1, 2.9.0-CUDA-12.9.1 |
 | `magrittr` | 2.0.3, 2.0.4 |
 | `Mail::Util` | 2.22 |
 | `make` | 4.3, 4.4.1 |
@@ -2295,7 +2295,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:2
 | `optimx` | 2023-10.21, 2025-4.9 |
 | `optmatch` | 0.10.8 |
 | `optparse` | 1.7.5 |
-| `optree` | 0.14.1 |
+| `optree` | 0.14.1, 0.18.0 |
 | `Optuna` | 2.10.0 |
 | `orbax_checkpoint` | 0.5.15, 0.5.18 |
 | `ORCA` | 5.0.3, 5.0.4, 6.0.0, 6.0.1, 6.0.1-avx2, 6.1.0-avx2 |
@@ -2643,9 +2643,9 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:2
 | `pytest-cov` | 7.1.0 |
 | `pytest-flakefinder` | 1.1.0 |
 | `pytest-mock` | 3.11.1, 3.14.0, 3.14.1, 3.15.1 |
-| `pytest-rerunfailures` | 12.0, 14.0, 15.0 |
+| `pytest-rerunfailures` | 12.0, 14.0, 15.0, 16.1 |
 | `pytest-shard` | 0.1.2 |
-| `pytest-subtests` | 0.13.1 |
+| `pytest-subtests` | 0.13.1, 0.15.0 |
 | `pytest-workflow` | 2.1.0, 2.1.0 |
 | `pytest-xdist` | 2.5.0, 3.3.1, 3.3.1, 3.6.1, 3.8.0 |
 | `Python` | 2.7.18, 2.7.18, 2.7.18-bare, 3.10.4, 3.10.4-bare, 3.10.8, 3.10.8-bare, 3.11.3, 3.11.5, 3.12.3, 3.13.1, 3.13.5, 3.14.2, 3.8.6, 3.9.5, 3.9.5-bare, 3.9.6, 3.9.6-bare |
@@ -3494,7 +3494,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:2
 | `tkrplot` | 0.0-27, 0.0-30 |
 | `tkWidgets` | 1.84.0, 1.88.0 |
 | `tldr` | 1.2.2 |
-| `tlparse` | 0.3.37 |
+| `tlparse` | 0.3.37, 0.4.3 |
 | `tm` | 0.7-15, 0.7-16 |
 | `tmap` | 3.3-4, 4.2 |
 | `tmaptools` | 3.1-1, 3.3 |
@@ -3594,7 +3594,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:2
 | `unikn` | 1.0.0 |
 | `uniqueAtomMat` | 0.1-3-2 |
 | `units` | 0.8-5, 1.0-0 |
-| `unittest-xml-reporting` | 3.1.0 |
+| `unittest-xml-reporting` | 3.1.0, 3.2.0 |
 | `UNIVERSAL::moniker` | 0.08 |
 | `universalmotif` | 1.24.2, 1.28.0 |
 | `Unix::Processors` | 2.046 |
@@ -3837,4 +3837,4 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-08 23:2
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-12-08 23:23
+**Last updated:** 2026-12-11 1:23
