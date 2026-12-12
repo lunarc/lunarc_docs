@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23)*
+Total number of applications: 3658, with 1 to 22 versions each *(2026-12-12 2:23)*
 ## A
 
 **[170 modules]**
@@ -179,7 +179,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 
 ## B
 
-**[177 modules]**
+**[178 modules]**
 
 | Modulename | Versions |
 | :--- | :--- |
@@ -194,6 +194,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `backports` | 1.5.0 |
 | `backports.entry-points-selectable` | 1.3.0 |
 | `backports.functools-lru-cache` | 2.0.0 |
+| `backports.zstd` | 1.2.0 |
 | `bacr` | 1.0.1 |
 | `ballgown` | 2.38.0, 2.42.0 |
 | `bamtofastq` | 1.4.1 |
@@ -423,7 +424,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `CGHcall` | 2.68.0, 2.72.0 |
 | `cghFLasso` | 0.2-1 |
 | `CGI` | 4.66, 4.70, 4.72 |
-| `Cgl` | 0.60.7, 0.60.8 |
+| `Cgl` | 0.60.7, 0.60.8, 0.60.9 |
 | `changepoint` | 2.3 |
 | `chardet` | 5.2.0, 7.4.3 |
 | `CharLS` | 2.4.1, 2.4.5 |
@@ -880,7 +881,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `expandvars` | 0.12.0 |
 | `expat` | 2.2.9, 2.4.1, 2.4.8, 2.4.9, 2.5.0, 2.6.2, 2.6.4, 2.7.1, 2.7.3 |
 | `Expect` | 1.38 |
-| `expecttest` | 0.1.3, 0.1.5, 0.2.1 |
+| `expecttest` | 0.1.3, 0.1.5, 0.2.1, 0.3.0 |
 | `ExperimentHub` | 2.14.0, 3.0.0 |
 | `expm` | 1.0-0 |
 | `Exporter::Declare` | 0.114 |
@@ -2121,7 +2122,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `MultiQC` | 1.14 |
 | `multitaper` | 1.0-17 |
 | `multtest` | 2.62.0, 2.66.0 |
-| `MUMPS` | 5.3.5-metis, 5.4.1-metis, 5.5.1-metis, 5.6.1-metis, 5.7.2-metis |
+| `MUMPS` | 5.3.5-metis, 5.4.1-metis, 5.5.1-metis, 5.6.1-metis, 5.7.2-metis, 5.8.1-metis |
 | `munsell` | 0.5.1 |
 | `muscat` | 1.20.0, 1.24.0 |
 | `MUSCLE` | 5.1.0 |
@@ -2187,7 +2188,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `network` | 1.18.2, 1.19.0 |
 | `networkDynamic` | 0.11.5 |
 | `networkLite` | 1.0.5, 1.1.0 |
-| `networkx` | 2.5, 2.6.3, 2.8.4, 3.0, 3.1, 3.2.1, 3.4.2 |
+| `networkx` | 2.5, 2.6.3, 2.8.4, 3.0, 3.1, 3.2.1, 3.4.2, 3.5 |
 | `neuralnet` | 1.44.2 |
 | `neuRosim` | 0.2-14 |
 | `Nextflow` | 23.10.0, 24.04.2, 24.10.0, 24.10.2, 24.10.9, 25.04.7 |
@@ -2320,7 +2321,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 
 ## P
 
-**[347 modules]**
+**[348 modules]**
 
 | Modulename | Versions |
 | :--- | :--- |
@@ -2543,8 +2544,8 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `propcache` | 0.2.0 |
 | `ProtGenerics` | 1.38.0, 1.42.0 |
 | `proto` | 1.0.0 |
-| `protobuf` | 23.0, 24.0, 25.3, 28.0, 3.14.0, 3.19.4, 35.0 |
-| `protobuf-python` | 3.19.4, 4.23.0, 4.24.0, 4.25.3, 5.28.0 |
+| `protobuf` | 23.0, 24.0, 25.3, 28.0, 3.14.0, 3.19.4, 31.1, 35.0, 6.31.1 |
+| `protobuf-python` | 3.19.4, 4.23.0, 4.24.0, 4.25.3, 5.28.0, 6.31.1 |
 | `proxy` | 0.4-27 |
 | `proxyC` | 0.4.1, 0.5.2 |
 | `PRROC` | 1.3.1, 1.4 |
@@ -2563,7 +2564,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `ptyprocess` | 0.7.0 |
 | `Publish` | 2023.01.17, 2025.07.24 |
 | `pugixml` | 1.12.1, 1.14 |
-| `PuLP` | 2.7.0, 2.8.0, 2.8.0, 3.1.1 |
+| `PuLP` | 2.7.0, 2.8.0, 2.8.0, 3.1.1, 3.3.0 |
 | `pulsar` | 0.3.11 |
 | `pure_eval` | 0.2.2 |
 | `PureCN` | 2.12.0, 2.16.0 |
@@ -2671,6 +2672,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `PyWavelets` | 1.1.1, 1.4.1 |
 | `PyYAML` | 5.3.1, 5.4.1, 6.0, 6.0.1, 6.0.2, 6.0.3 |
 | `PyZMQ` | 24.0.1, 25.1.1, 25.1.2, 26.2.0 |
+| `pyzstd` | 0.19.0, 0.19.0 |
 
 ## Q
 
@@ -3344,7 +3346,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `SWIG` | 4.0.2, 4.1.1, 4.2.1, 4.3.1 |
 | `Switch` | 2.17 |
 | `symmoments` | 1.2.1 |
-| `sympy` | 1.10.1, 1.11.1, 1.12, 1.13.3 |
+| `sympy` | 1.10.1, 1.11.1, 1.12, 1.13.3, 1.14.0 |
 | `sys` | 3.4.3 |
 | `Sys::HostIP` | 2.120 |
 | `Sys::Info` | 0.7811 |
@@ -3356,7 +3358,7 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 
 ## T
 
-**[204 modules]**
+**[206 modules]**
 
 | Modulename | Versions |
 | :--- | :--- |
@@ -3536,6 +3538,8 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `TRIQS` | 3.1.1, 3.2.0 |
 | `TRIQS-cthyb` | 3.2.1 |
 | `TRIQS-tprf` | 3.2.1 |
+| `Triton` | 3.5.0-CUDA-12.9.1 |
+| `triton` | 3.5.0 |
 | `trogon` | 0.5.0 |
 | `trove-classifiers` | 2025.2.18.16, 2025.5.9.12, 2026.1.14.14 |
 | `TruncatedNormal` | 2.3 |
@@ -3837,4 +3841,4 @@ Total number of applications: 3654, with 1 to 22 versions each *(2026-12-11 1:23
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-12-11 1:23
+**Last updated:** 2026-12-12 2:23
