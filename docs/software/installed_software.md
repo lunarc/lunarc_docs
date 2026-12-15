@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3658, with 1 to 22 versions each *(2026-12-12 2:23)*
+Total number of applications: 3658, with 1 to 22 versions each *(2026-12-15 5:23)*
 ## A
 
 **[170 modules]**
@@ -2257,7 +2257,7 @@ Total number of applications: 3658, with 1 to 22 versions each *(2026-12-12 2:23
 | `officer` | 0.6.7, 0.7.0 |
 | `oligo` | 1.70.0, 1.74.0 |
 | `oligoClasses` | 1.68.0, 1.72.0 |
-| `ollama` | 0.32.14, 0.40.19 |
+| `ollama` | 0.32.14, 0.40.19, 0.40.22 |
 | `onetimepass` | 1.0.1 |
 | `ontologyIndex` | 2.12 |
 | `oompaBase` | 3.2.10, 3.2.9 |
@@ -3841,4 +3841,4 @@ Total number of applications: 3658, with 1 to 22 versions each *(2026-12-12 2:23
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-12-12 2:23
+**Last updated:** 2026-12-15 5:23
