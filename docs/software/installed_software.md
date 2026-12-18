@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3659, with 1 to 22 versions each *(2026-12-18 8:23)*
+Total number of applications: 3659, with 1 to 22 versions each *(2026-12-18 11:23)*
 ## A
 
 **[170 modules]**
@@ -3838,8 +3838,8 @@ Total number of applications: 3659, with 1 to 22 versions each *(2026-12-18 8:23
 | `zoo` | 1.8-12, 1.8-14 |
 | `Zopfli` | 1.0.3 |
 | `zstandard` | 0.22.0, 0.23.0 |
-| `zstd` | 1.4.5, 1.4.9, 1.5.0, 1.5.2, 1.5.5, 1.5.6, 1.5.7, 1.5.7 |
+| `zstd` | 1.4.5, 1.4.9, 1.5.0, 1.5.2, 1.5.5, 1.5.6, 1.5.7 |
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-12-18 8:23
+**Last updated:** 2026-12-18 11:23
