@@ -1,5 +1,5 @@
 # Applications installed as modules
-Total number of applications: 3658, with 1 to 22 versions each *(2026-12-15 5:23)*
+Total number of applications: 3659, with 1 to 22 versions each *(2026-12-18 8:23)*
 ## A
 
 **[170 modules]**
@@ -3623,7 +3623,7 @@ Total number of applications: 3658, with 1 to 22 versions each *(2026-12-15 5:23
 
 ## V
 
-**[41 modules]**
+**[42 modules]**
 
 | Modulename | Versions |
 | :--- | :--- |
@@ -3660,6 +3660,7 @@ Total number of applications: 3658, with 1 to 22 versions each *(2026-12-15 5:23
 | `virtualenv` | 20.23.1, 20.24.6, 20.26.2, 20.29.2, 20.29.2, 20.32.0, 20.32.0, 21.3.0, 21.3.0 |
 | `visdat` | 0.6.0 |
 | `visNetwork` | 2.1.2, 2.1.4 |
+| `vLLM` | 0.35.0 |
 | `VMD` | 1.9.4a57 |
 | `Voro++` | 0.4.6 |
 | `vroom` | 1.6.5, 1.6.6 |
@@ -3841,4 +3842,4 @@ Total number of applications: 3658, with 1 to 22 versions each *(2026-12-15 5:23
 | `zUMIs` | 2.9.7-R-4.3.2 |
 
 ---
-**Last updated:** 2026-12-15 5:23
+**Last updated:** 2026-12-18 8:23
